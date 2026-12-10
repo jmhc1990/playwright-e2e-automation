@@ -98,13 +98,7 @@ En Windows también se puede instalar solo Chromium con `npx playwright install 
 | `npm run lint:fix`           | Aplicar correcciones automáticas de ESLint.                                 |
 | `npm run format`             | Formatear los archivos TypeScript con Prettier.                             |
 | `npm run format:check`       | Comprobar el formato sin modificar archivos.                                |
-| `npx playwright show-report` | Abrir localmente el último reporte HTML generado.                           |
-
-
-##Diagrama
-
-[![Architecture diagram of jmhc1990/playwright-e2e-automation](https://gitdiagram.com/jmhc1990/playwright-e2e-automation/diagram.png)](https://gitdiagram.com/jmhc1990/playwright-e2e-automation?utm_source=readme&utm_medium=picture)
-
+| `npx playwright show-report` | Abrir localmente el último reporte HTML 
 
 ## Tecnologías
 
